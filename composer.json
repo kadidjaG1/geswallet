@@ -1,0 +1,16 @@
+{
+    "name": "geswallet/app",
+    "description": "Gestion de Wallet",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nana",
+            "email": "nana-kadidjatou.iro@ism.edu.sn"
+        }
+    ],
+    "require": {}
+}
